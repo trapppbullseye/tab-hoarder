@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Port scanning",
+    "slug": "01-port-scanning",
+    "body": "nmap -sV -p- 10.0.0.0/24 maps open services on a network you own.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "nmap -sV -p- 10.0.0.0/24 maps open services on a network you own."
+    }
+  },
+  {
+    "id": 2,
+    "title": "Service fingerprinting",
+    "slug": "02-service-fingerprinting",
+    "body": "Match banners to versions so you know your real patch level.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Match banners to versions so you know your real patch level."
+    }
+  },
+  {
+    "id": 3,
+    "title": "Banner grabbing",
+    "slug": "03-banner-grabbing",
+    "body": "nc -v host 22 reveals the SSH banner and protocol version.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "nc -v host 22 reveals the SSH banner and protocol version."
+    }
+  },
+  {
+    "id": 4,
+    "title": "TLS audit",
+    "slug": "04-tls-audit",
+    "body": "openssl s_client -connect host:443 -showcerts checks chain and expiry.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "openssl s_client -connect host:443 -showcerts checks chain and expiry."
+    }
+  },
+  {
+    "id": 5,
+    "title": "Cert inventory",
+    "slug": "05-cert-inventory",
+    "body": "Track expiry dates; an expired internal cert is an outage, not a hack.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Track expiry dates; an expired internal cert is an outage, not a hack."
+    }
+  },
+  {
+    "id": 6,
+    "title": "DNS enumeration",
+    "slug": "06-dns-enumeration",
+    "body": "dig +short host AXFR; a leaked zone file is still a real finding.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "dig +short host AXFR; a leaked zone file is still a real finding."
+    }
+  },
+  {
+    "id": 7,
+    "title": "Subdomain discovery",
+    "slug": "07-subdomain-discovery",
+    "body": "Certificate transparency logs list hostnames you forgot you owned.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Certificate transparency logs list hostnames you forgot you owned."
+    }
+  },
+  {
+    "id": 8,
+    "title": "Whois hygiene",
+    "slug": "08-whois-hygiene",
+    "body": "Registrar lock, private WHOIS, MFA on the registrar account.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Registrar lock, private WHOIS, MFA on the registrar account."
+    }
+  },
+  {
+    "id": 9,
+    "title": "Secret scanning",
+    "slug": "09-secret-scanning",
+    "body": "Check history, not just the working tree: git log -p | grep -i key.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Check history, not just the working tree: git log -p | grep -i key."
+    }
+  },
+  {
+    "id": 10,
+    "title": "Dependency audit",
+    "slug": "10-dependency-audit",
+    "body": "pip-audit / npm audit surface known CVEs in your lockfile.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "pip-audit / npm audit surface known CVEs in your lockfile."
+    }
+  },
+  {
+    "id": 11,
+    "title": "Hash checks",
+    "slug": "11-hash-checks",
+    "body": "sha256sum every download and compare with the published value.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "sha256sum every download and compare with the published value."
+    }
+  },
+  {
+    "id": 12,
+    "title": "File integrity",
+    "slug": "12-file-integrity",
+    "body": "Baseline hashes of /etc, diff nightly, alert on drift.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Baseline hashes of /etc, diff nightly, alert on drift."
+    }
+  },
+  {
+    "id": 13,
+    "title": "Log review",
+    "slug": "13-log-review",
+    "body": "Failures cluster before compromises: sshd 'Failed password' bursts first.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Failures cluster before compromises: sshd 'Failed password' bursts first."
+    }
+  },
+  {
+    "id": 14,
+    "title": "Firewall defaults",
+    "slug": "14-firewall-defaults",
+    "body": "Deny inbound by default, allow by exception, log the drops.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Deny inbound by default, allow by exception, log the drops."
+    }
+  },
+  {
+    "id": 15,
+    "title": "Password policy",
+    "slug": "15-password-policy",
+    "body": "Length beats complexity: 16+ chars plus a breach-list check.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Length beats complexity: 16+ chars plus a breach-list check."
+    }
+  },
+  {
+    "id": 16,
+    "title": "Metadata stripping",
+    "slug": "16-metadata-stripping",
+    "body": "exiftool -all= photo.jpg before anything goes public.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "exiftool -all= photo.jpg before anything goes public."
+    }
+  },
+  {
+    "id": 17,
+    "title": "Backup encryption",
+    "slug": "17-backup-encryption",
+    "body": "age or gpg --symmetric, encrypted at rest and offsite.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "age or gpg --symmetric, encrypted at rest and offsite."
+    }
+  },
+  {
+    "id": 18,
+    "title": "Tor exit check",
+    "slug": "18-tor-exit-check",
+    "body": "Know what an exit node can see by testing it in an isolated lab.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Know what an exit node can see by testing it in an isolated lab."
+    }
+  },
+  {
+    "id": 19,
+    "title": "CVE triage",
+    "slug": "19-cve-triage",
+    "body": "CVSS alone lies; rank by reachability and exposure.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "CVSS alone lies; rank by reachability and exposure."
+    }
+  },
+  {
+    "id": 20,
+    "title": "Lab discipline",
+    "slug": "20-lab-discipline",
+    "body": "Only scan what you own. Written scope, isolated VLAN, no exceptions.",
+    "meta": {
+      "scope": "systems you own",
+      "note": "Only scan what you own. Written scope, isolated VLAN, no exceptions."
+    }
+  }
+]

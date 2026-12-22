@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tab-hoarder</title>
+<meta name="description" content="Save and restore tab sessions">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header><h1>tab-hoarder</h1>
+<p class="sub">Save and restore tab sessions &middot; 20 entries</p></header>
+<main><input id="q" type="search" placeholder="filter 20 entries...">
+<div class="grid">
+<article class="card" data-entry="port scanning nmap -sv -p- 10.0.0.0/24 maps open services on a network you own."><h2><a href="entries/01-port-scanning.html">Port scanning</a></h2><p>nmap -sV -p- 10.0.0.0/24 maps open services on a network you own.</p></article>
+<article class="card" data-entry="service fingerprinting match banners to versions so you know your real patch level."><h2><a href="entries/02-service-fingerprinting.html">Service fingerprinting</a></h2><p>Match banners to versions so you know your real patch level.</p></article>
+<article class="card" data-entry="banner grabbing nc -v host 22 reveals the ssh banner and protocol version."><h2><a href="entries/03-banner-grabbing.html">Banner grabbing</a></h2><p>nc -v host 22 reveals the SSH banner and protocol version.</p></article>
+<article class="card" data-entry="tls audit openssl s_client -connect host:443 -showcerts checks chain and expiry."><h2><a href="entries/04-tls-audit.html">TLS audit</a></h2><p>openssl s_client -connect host:443 -showcerts checks chain and expiry.</p></article>
+<article class="card" data-entry="cert inventory track expiry dates; an expired internal cert is an outage, not a hack."><h2><a href="entries/05-cert-inventory.html">Cert inventory</a></h2><p>Track expiry dates; an expired internal cert is an outage, not a hack.</p></article>
+<article class="card" data-entry="dns enumeration dig +short host axfr; a leaked zone file is still a real finding."><h2><a href="entries/06-dns-enumeration.html">DNS enumeration</a></h2><p>dig +short host AXFR; a leaked zone file is still a real finding.</p></article>
+<article class="card" data-entry="subdomain discovery certificate transparency logs list hostnames you forgot you owned."><h2><a href="entries/07-subdomain-discovery.html">Subdomain discovery</a></h2><p>Certificate transparency logs list hostnames you forgot you owned.</p></article>
+<article class="card" data-entry="whois hygiene registrar lock, private whois, mfa on the registrar account."><h2><a href="entries/08-whois-hygiene.html">Whois hygiene</a></h2><p>Registrar lock, private WHOIS, MFA on the registrar account.</p></article>
+<article class="card" data-entry="secret scanning check history, not just the working tree: git log -p | grep -i key."><h2><a href="entries/09-secret-scanning.html">Secret scanning</a></h2><p>Check history, not just the working tree: git log -p | grep -i key.</p></article>
+<article class="card" data-entry="dependency audit pip-audit / npm audit surface known cves in your lockfile."><h2><a href="entries/10-dependency-audit.html">Dependency audit</a></h2><p>pip-audit / npm audit surface known CVEs in your lockfile.</p></article>
+<article class="card" data-entry="hash checks sha256sum every download and compare with the published value."><h2><a href="entries/11-hash-checks.html">Hash checks</a></h2><p>sha256sum every download and compare with the published value.</p></article>
+<article class="card" data-entry="file integrity baseline hashes of /etc, diff nightly, alert on drift."><h2><a href="entries/12-file-integrity.html">File integrity</a></h2><p>Baseline hashes of /etc, diff nightly, alert on drift.</p></article>
+<article class="card" data-entry="log review failures cluster before compromises: sshd &#x27;failed password&#x27; bursts first."><h2><a href="entries/13-log-review.html">Log review</a></h2><p>Failures cluster before compromises: sshd &#x27;Failed password&#x27; bursts first.</p></article>
+<article class="card" data-entry="firewall defaults deny inbound by default, allow by exception, log the drops."><h2><a href="entries/14-firewall-defaults.html">Firewall defaults</a></h2><p>Deny inbound by default, allow by exception, log the drops.</p></article>
+<article class="card" data-entry="password policy length beats complexity: 16+ chars plus a breach-list check."><h2><a href="entries/15-password-policy.html">Password policy</a></h2><p>Length beats complexity: 16+ chars plus a breach-list check.</p></article>
+<article class="card" data-entry="metadata stripping exiftool -all= photo.jpg before anything goes public."><h2><a href="entries/16-metadata-stripping.html">Metadata stripping</a></h2><p>exiftool -all= photo.jpg before anything goes public.</p></article>
+<article class="card" data-entry="backup encryption age or gpg --symmetric, encrypted at rest and offsite."><h2><a href="entries/17-backup-encryption.html">Backup encryption</a></h2><p>age or gpg --symmetric, encrypted at rest and offsite.</p></article>
+<article class="card" data-entry="tor exit check know what an exit node can see by testing it in an isolated lab."><h2><a href="entries/18-tor-exit-check.html">Tor exit check</a></h2><p>Know what an exit node can see by testing it in an isolated lab.</p></article>
+<article class="card" data-entry="cve triage cvss alone lies; rank by reachability and exposure."><h2><a href="entries/19-cve-triage.html">CVE triage</a></h2><p>CVSS alone lies; rank by reachability and exposure.</p></article>
+<article class="card" data-entry="lab discipline only scan what you own. written scope, isolated vlan, no exceptions."><h2><a href="entries/20-lab-discipline.html">Lab discipline</a></h2><p>Only scan what you own. Written scope, isolated VLAN, no exceptions.</p></article>
+</div></main>
+<footer>MIT licensed. No tracking, no dependencies.</footer>
+<script src="assets/app.js"></script></body></html>
